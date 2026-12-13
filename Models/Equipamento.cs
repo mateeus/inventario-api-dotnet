@@ -1,6 +1,6 @@
 ﻿namespace InventarioApi.Models;
 
-public class Equipamentos
+public class Equipamento
 {
     
 }
