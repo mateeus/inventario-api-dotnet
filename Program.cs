@@ -21,7 +21,6 @@ using (var scope = app.Services.CreateScope())
 app.UseSwagger();
 app.UseSwaggerUI();
 
-// Registra todas as rotas de equipamentos
 app.MapEquipamentoEndpoints();
 
 app.Run();
